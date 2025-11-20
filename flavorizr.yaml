@@ -1,0 +1,29 @@
+flavors:
+  iceDev:
+    app:
+      name: "[Dev] Ice"
+    android:
+      applicationId: "com.atease.vsm.ice.dev"
+    ios:
+      bundleId: "com.atease.vsm.ice.dev"
+  iceProd:
+    app:
+      name: "Ice"
+    android:
+      applicationId: "com.atease.vsm.ice"
+    ios:
+      bundleId: "com.atease.vsm.ice"
+  abiceDev:
+    app:
+      name: "[Dev] ABIce"
+    android:
+      applicationId: "com.atease.vsm.abice.dev"
+    ios:
+      bundleId: "com.atease.vsm.abice.dev"
+  abiceProd:
+    app:
+      name: "ABIce"
+    android:
+      applicationId: "com.atease.vsm.abice"
+    ios:
+      bundleId: "com.atease.vsm.abice"

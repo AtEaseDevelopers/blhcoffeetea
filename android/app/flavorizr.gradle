@@ -1,0 +1,26 @@
+android {
+    flavorDimensions += "flavor-type"
+
+    productFlavors {
+        iceDev {
+            dimension "flavor-type"
+            applicationId "com.atease.vsm.blh.dev"
+            resValue "string", "app_name", "[Dev] BLH"
+        }
+        iceProd {
+            dimension "flavor-type"
+            applicationId "com.atease.vsm.blh"
+            resValue "string", "app_name", "BLH"
+        }
+        abiceDev {
+            dimension "flavor-type"
+            applicationId "com.atease.vsm.abice.dev"
+            resValue "string", "app_name", "[Dev] ABIce"
+        }
+        abiceProd {
+            dimension "flavor-type"
+            applicationId "com.atease.vsm.abice"
+            resValue "string", "app_name", "AB Ice"
+        }
+    }
+}

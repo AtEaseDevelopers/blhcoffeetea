@@ -1,0 +1,2 @@
+/Users/nivlekv/Desktop/Source/vanmobileapps/blh/android/app/.cxx/RelWithDebInfo/5qq194e6/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/nivlekv/Desktop/Source/vanmobileapps/blh/android/app/.cxx/RelWithDebInfo/5qq194e6/arm64-v8a/CMakeFiles/rebuild_cache.dir
